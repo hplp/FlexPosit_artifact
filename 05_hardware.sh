@@ -42,6 +42,9 @@ chmod +x "$HW_DIR/sim/mem/cacti/cacti" "$HW_DIR/ramulator/ramulator2" 2>/dev/nul
 # Simulator needs `python` on PATH; export the current conda env's python
 export PATH="$(dirname "$(command -v "$PY")"):$PATH"
 
+echo "[check] Model workloads"
+( cd "$HW_DIR" && "$PY" sim/check_workloads.py )
+
 if [[ "${FULL:-0}" == "1" ]]; then
   echo "[FULL] Regenerating Figure 11 data via bundled simulator..."
   ( cd "$HW_DIR" && bash sim/run_fig11_sim.sh )
@@ -49,6 +52,9 @@ fi
 
 echo "[sim] Regenerating Table 10 workload-sensitivity data (~2-3 h)..."
 ( cd "$HW_DIR" && bash sim/run_table7_sim.sh )
+
+echo "[check] Simulator logs"
+( cd "$HW_DIR" && "$PY" sim/check_workloads.py --logs fig11_hardware_metrics/data --logs table7_workload_sens/data )
 
 echo "[replot] Figure 11"
 ( cd "$HW_DIR" && "$PY" fig11_hardware_metrics/plot_fig11.py )

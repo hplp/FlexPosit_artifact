@@ -4,53 +4,53 @@ Input Precision: 4-bit, Weight Precision: Variable (per-model)
 Context Length: 256, Generation Mode: True
 Models to test: 9
 pe_energy: 0.33406
-pe_area: 214.6
+pe_area: 178.5
 pe_dp_size: 1
 
 [1/9] Model: gpt2-large (W_prec: 8.0000-bit)
-  Total Cycle:        3,369,778
-  PE Array Area:      0.130477 mm²
+  Total Cycle:        39,228,442
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
-  DRAM Energy:        673.02 uJ
-  On-chip Energy:     659.46 uJ
-  Total Energy:       1332.48 uJ
-  Total Ops:          38.84 GOPS
-  Total Power:        395.42 mW
-  Total GOps per Power: 98.22 GOPS/W
-  Energy Delay Product: 4490164018.25
+  Total Area:         1.070079 mm²
+  DRAM Energy:        7946.10 uJ
+  On-chip Energy:     7558.53 uJ
+  Total Energy:       15504.63 uJ
+  Total Ops:          39.42 GOPS
+  Total Power:        395.24 mW
+  Total GOps per Power: 99.74 GOPS/W
+  Energy Delay Product: 608222354202.23
   --- Energy Breakdown ---
-  PE Compute Energy:  546.81 uJ
-  SRAM Read Energy:   81.74 uJ
-  SRAM Write Energy:  30.91 uJ
-  Total MACs:         65,434,880
+  PE Compute Energy:  6260.63 uJ
+  SRAM Read Energy:   935.87 uJ
+  SRAM Write Energy:  362.03 uJ
+  Total MACs:         773,223,680
 
 [2/9] Model: gpt2-xl (W_prec: 8.0000-bit)
-  Total Cycle:        4,251,393
-  PE Array Area:      0.130477 mm²
+  Total Cycle:        79,051,425
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
-  DRAM Energy:        848.74 uJ
-  On-chip Energy:     838.66 uJ
-  Total Energy:       1687.40 uJ
-  Total Ops:          38.88 GOPS
-  Total Power:        396.91 mW
-  Total GOps per Power: 97.95 GOPS/W
-  Energy Delay Product: 7173799324.16
+  Total Area:         1.070079 mm²
+  DRAM Energy:        16057.57 uJ
+  On-chip Energy:     15272.00 uJ
+  Total Energy:       31329.57 uJ
+  Total Ops:          39.40 GOPS
+  Total Power:        396.32 mW
+  Total GOps per Power: 99.41 GOPS/W
+  Energy Delay Product: 2476647104849.45
   --- Energy Breakdown ---
-  PE Compute Energy:  695.45 uJ
-  SRAM Read Energy:   103.96 uJ
-  SRAM Write Energy:  39.25 uJ
-  Total MACs:         82,638,400
+  PE Compute Energy:  12651.88 uJ
+  SRAM Read Energy:   1891.27 uJ
+  SRAM Write Energy:  728.85 uJ
+  Total MACs:         1,557,198,400
 
 [3/9] Model: microsoft/phi-2 (W_prec: 8.0000-bit)
   Total Cycle:        134,550,620
-  PE Array Area:      0.130477 mm²
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
+  Total Area:         1.070079 mm²
   DRAM Energy:        27357.32 uJ
   On-chip Energy:     25861.34 uJ
   Total Energy:       53218.67 uJ
@@ -66,10 +66,10 @@ pe_dp_size: 1
 
 [4/9] Model: facebook/opt-2.7b (W_prec: 8.0000-bit)
   Total Cycle:        134,429,724
-  PE Array Area:      0.130477 mm²
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
+  Total Area:         1.070079 mm²
   DRAM Energy:        27332.61 uJ
   On-chip Energy:     25837.82 uJ
   Total Energy:       53170.42 uJ
@@ -85,10 +85,10 @@ pe_dp_size: 1
 
 [5/9] Model: meta-llama/Llama-2-7b-hf (W_prec: 8.0000-bit)
   Total Cycle:        335,762,496
-  PE Array Area:      0.130477 mm²
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
+  Total Area:         1.070079 mm²
   DRAM Energy:        68350.02 uJ
   On-chip Energy:     64171.03 uJ
   Total Energy:       132521.05 uJ
@@ -104,10 +104,10 @@ pe_dp_size: 1
 
 [6/9] Model: Qwen/Qwen2.5-7B (W_prec: 8.0000-bit)
   Total Cycle:        359,265,352
-  PE Array Area:      0.130477 mm²
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
+  Total Area:         1.070079 mm²
   DRAM Energy:        73120.52 uJ
   On-chip Energy:     68782.55 uJ
   Total Energy:       141903.07 uJ
@@ -123,10 +123,10 @@ pe_dp_size: 1
 
 [7/9] Model: mistralai/Mistral-7B-v0.1 (W_prec: 8.0000-bit)
   Total Cycle:        361,275,872
-  PE Array Area:      0.130477 mm²
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
+  Total Area:         1.070079 mm²
   DRAM Energy:        73492.12 uJ
   On-chip Energy:     69074.35 uJ
   Total Energy:       142566.47 uJ
@@ -142,10 +142,10 @@ pe_dp_size: 1
 
 [8/9] Model: deepseek-ai/deepseek-llm-7b-base (W_prec: 8.0000-bit)
   Total Cycle:        329,839,734
-  PE Array Area:      0.130477 mm²
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
+  Total Area:         1.070079 mm²
   DRAM Energy:        67146.12 uJ
   On-chip Energy:     63031.06 uJ
   Total Energy:       130177.18 uJ
@@ -161,10 +161,10 @@ pe_dp_size: 1
 
 [9/9] Model: Qwen/Qwen2.5-14B (W_prec: 8.0000-bit)
   Total Cycle:        711,143,083
-  PE Array Area:      0.130477 mm²
+  PE Array Area:      0.108528 mm²
   Weight Buffer:      0.494397 mm²
   Input Buffer:       0.467155 mm²
-  Total Area:         1.092028 mm²
+  Total Area:         1.070079 mm²
   DRAM Energy:        144646.90 uJ
   On-chip Energy:     135895.22 uJ
   Total Energy:       280542.12 uJ
@@ -180,5 +180,5 @@ pe_dp_size: 1
 
 
 Summary:
-Latency (cycles): [3369778, 4251393, 134550620, 134429724, 335762496, 359265352, 361275872, 329839734, 711143083]
-Energy [On-chip, Total] (uJ): [[659, 1332], [839, 1687], [25861, 53219], [25838, 53170], [64171, 132521], [68783, 141903], [69074, 142566], [63031, 130177], [135895, 280542]]
+Latency (cycles): [39228442, 79051425, 134550620, 134429724, 335762496, 359265352, 361275872, 329839734, 711143083]
+Energy [On-chip, Total] (uJ): [[7559, 15505], [15272, 31330], [25861, 53219], [25838, 53170], [64171, 132521], [68783, 141903], [69074, 142566], [63031, 130177], [135895, 280542]]

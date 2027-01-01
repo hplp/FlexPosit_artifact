@@ -6,68 +6,68 @@ Context Length: 256, Generation Mode: True
 Use Scale Overhead: True, Group Size: 128
 Models to test: 9
 pe_energy: 0.39593
-pe_area: 777
+pe_area: 887.2
 
 [1/9] Model: gpt2-large
-  Total Cycle:        4,125,808
-  PE Array Area:      0.099456 mm²
+  Total Cycle:        48,362,608
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
-  DRAM Energy:        351.00 uJ
-  On-chip Energy:     448.81 uJ
-  Total Energy:       799.80 uJ
-  Total Ops:          31.72 GOPS
-  Total Power:        193.85 mW
-  Total GOps per Power: 163.63 GOPS/W
-  Energy Delay Product: 3299831805.60
-  Total MACs:         65,434,880
+  Total Area:         1.140689 mm²
+  DRAM Energy:        3983.66 uJ
+  On-chip Energy:     5310.12 uJ
+  Total Energy:       9293.78 uJ
+  Total Ops:          31.98 GOPS
+  Total Power:        192.17 mW
+  Total GOps per Power: 166.40 GOPS/W
+  Energy Delay Product: 449471613627.79
+  Total MACs:         773,223,680
   Bottleneck Analysis:
-    Total Layers:         73
-    Memory-bound Layers:  72 (98.6%)
-    Compute-bound Layers: 1 (1.4%)
+    Total Layers:         217
+    Memory-bound Layers:  72 (33.2%)
+    Compute-bound Layers: 145 (66.8%)
   Latency Contribution:
-    Total Latency:        4,125,808 cycles
-    From Compute-bound:   4,021,120 cycles (97.5%)
-    From Memory-bound:    104,688 cycles (2.5%)
+    Total Latency:        48,362,608 cycles
+    From Compute-bound:   48,257,920 cycles (99.8%)
+    From Memory-bound:    104,688 cycles (0.2%)
 
   --- Energy Breakdown ---
-  PE Compute Energy:  310.23 uJ
-  SRAM Read Energy:   95.42 uJ
-  SRAM Write Energy:  43.15 uJ
+  PE Compute Energy:  3673.05 uJ
+  SRAM Read Energy:   1129.73 uJ
+  SRAM Write Energy:  507.34 uJ
 [2/9] Model: gpt2-xl
-  Total Cycle:        5,240,672
-  PE Array Area:      0.099456 mm²
+  Total Cycle:        97,400,672
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
-  DRAM Energy:        453.55 uJ
-  On-chip Energy:     564.37 uJ
-  Total Energy:       1017.91 uJ
-  Total Ops:          31.54 GOPS
-  Total Power:        194.23 mW
-  Total GOps per Power: 162.37 GOPS/W
-  Energy Delay Product: 5334556635.46
-  Total MACs:         82,638,400
+  Total Area:         1.140689 mm²
+  DRAM Energy:        8034.54 uJ
+  On-chip Energy:     10691.84 uJ
+  Total Energy:       18726.38 uJ
+  Total Ops:          31.98 GOPS
+  Total Power:        192.26 mW
+  Total GOps per Power: 166.31 GOPS/W
+  Energy Delay Product: 1823961846085.43
+  Total MACs:         1,557,198,400
   Bottleneck Analysis:
-    Total Layers:         97
-    Memory-bound Layers:  96 (99.0%)
-    Compute-bound Layers: 1 (1.0%)
+    Total Layers:         289
+    Memory-bound Layers:  96 (33.2%)
+    Compute-bound Layers: 193 (66.8%)
   Latency Contribution:
-    Total Latency:        5,240,672 cycles
-    From Compute-bound:   5,026,400 cycles (95.9%)
-    From Memory-bound:    214,272 cycles (4.1%)
+    Total Latency:        97,400,672 cycles
+    From Compute-bound:   97,186,400 cycles (99.8%)
+    From Memory-bound:    214,272 cycles (0.2%)
 
   --- Energy Breakdown ---
-  PE Compute Energy:  389.81 uJ
-  SRAM Read Energy:   119.89 uJ
-  SRAM Write Energy:  54.67 uJ
+  PE Compute Energy:  7395.68 uJ
+  SRAM Read Energy:   2274.71 uJ
+  SRAM Write Energy:  1021.45 uJ
 [3/9] Model: microsoft/phi-2
   Total Cycle:        165,760,256
-  PE Array Area:      0.099456 mm²
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
+  Total Area:         1.140689 mm²
   DRAM Energy:        13723.87 uJ
   On-chip Energy:     18196.17 uJ
   Total Energy:       31920.04 uJ
@@ -91,10 +91,10 @@ pe_area: 777
   SRAM Write Energy:  1737.87 uJ
 [4/9] Model: facebook/opt-2.7b
   Total Cycle:        165,611,776
-  PE Array Area:      0.099456 mm²
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
+  Total Area:         1.140689 mm²
   DRAM Energy:        13711.49 uJ
   On-chip Energy:     18179.85 uJ
   Total Energy:       31891.34 uJ
@@ -118,10 +118,10 @@ pe_area: 777
   SRAM Write Energy:  1736.32 uJ
 [5/9] Model: meta-llama/Llama-2-7b-hf
   Total Cycle:        413,407,552
-  PE Array Area:      0.099456 mm²
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
+  Total Area:         1.140689 mm²
   DRAM Energy:        34250.07 uJ
   On-chip Energy:     45394.35 uJ
   Total Energy:       79644.43 uJ
@@ -145,10 +145,10 @@ pe_area: 777
   SRAM Write Energy:  4333.31 uJ
 [6/9] Model: Qwen/Qwen2.5-7B
   Total Cycle:        442,011,864
-  PE Array Area:      0.099456 mm²
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
+  Total Area:         1.140689 mm²
   DRAM Energy:        36582.19 uJ
   On-chip Energy:     48568.87 uJ
   Total Energy:       85151.07 uJ
@@ -172,10 +172,10 @@ pe_area: 777
   SRAM Write Energy:  4633.41 uJ
 [7/9] Model: mistralai/Mistral-7B-v0.1
   Total Cycle:        444,556,608
-  PE Array Area:      0.099456 mm²
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
+  Total Area:         1.140689 mm²
   DRAM Energy:        36787.85 uJ
   On-chip Energy:     48848.18 uJ
   Total Energy:       85636.03 uJ
@@ -199,10 +199,10 @@ pe_area: 777
   SRAM Write Energy:  4660.29 uJ
 [8/9] Model: deepseek-ai/deepseek-llm-7b-base
   Total Cycle:        406,103,980
-  PE Array Area:      0.099456 mm²
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
+  Total Area:         1.140689 mm²
   DRAM Energy:        33644.56 uJ
   On-chip Energy:     44593.81 uJ
   Total Energy:       78238.37 uJ
@@ -226,10 +226,10 @@ pe_area: 777
   SRAM Write Energy:  4256.76 uJ
 [9/9] Model: Qwen/Qwen2.5-14B
   Total Cycle:        874,828,512
-  PE Array Area:      0.099456 mm²
+  PE Array Area:      0.113562 mm²
   Weight Buffer:      0.502745 mm²
   Input Buffer:       0.524382 mm²
-  Total Area:         1.126583 mm²
+  Total Area:         1.140689 mm²
   DRAM Energy:        72351.81 uJ
   On-chip Energy:     96125.23 uJ
   Total Energy:       168477.04 uJ
@@ -253,5 +253,5 @@ pe_area: 777
   SRAM Write Energy:  9168.95 uJ
 
 Summary:
-Latency (cycles): [4125808, 5240672, 165760256, 165611776, 413407552, 442011864, 444556608, 406103980, 874828512]
-Energy [On-chip, Total] (uJ): [[449, 800], [564, 1018], [18196, 31920], [18180, 31891], [45394, 79644], [48569, 85151], [48848, 85636], [44594, 78238], [96125, 168477]]
+Latency (cycles): [48362608, 97400672, 165760256, 165611776, 413407552, 442011864, 444556608, 406103980, 874828512]
+Energy [On-chip, Total] (uJ): [[5310, 9294], [10692, 18726], [18196, 31920], [18180, 31891], [45394, 79644], [48569, 85151], [48848, 85636], [44594, 78238], [96125, 168477]]
