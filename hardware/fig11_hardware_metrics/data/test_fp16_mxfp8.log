@@ -7,48 +7,48 @@ pe_energy: 0.3786  (estimated 0.73x FP16; table gives area only)
 pe_area: 768.0
 
 [1/9] Model: gpt2-large
-  Total Cycle:        7,268,608
+  Total Cycle:        86,111,488
   PE Array Area:      0.110592 mm²
   Weight Buffer:      0.459849 mm²
   Input Buffer:       0.485785 mm²
   Total Area:         1.056226 mm²
-  DRAM Energy:        683.75 uJ
-  On-chip Energy:     976.87 uJ
-  Total Energy:       1660.63 uJ
-  Total Ops:          18.00 GOPS
-  Total Power:        228.47 mW
-  Total GOps per Power: 78.81 GOPS/W
-  Energy Delay Product: 12070450061.85
+  DRAM Energy:        7962.01 uJ
+  On-chip Energy:     11570.25 uJ
+  Total Energy:       19532.26 uJ
+  Total Ops:          17.96 GOPS
+  Total Power:        226.83 mW
+  Total GOps per Power: 79.17 GOPS/W
+  Energy Delay Product: 1681951923092.57
   Bottleneck Analysis:
-    Total Layers:         73
+    Total Layers:         217
     Memory-bound Layers:  0 (0.0%)
-    Compute-bound Layers: 73 (100.0%)
+    Compute-bound Layers: 217 (100.0%)
   Latency Contribution:
-    Total Latency:        7,268,608 cycles
-    From Compute-bound:   7,268,608 cycles (100.0%)
+    Total Latency:        86,111,488 cycles
+    From Compute-bound:   86,111,488 cycles (100.0%)
     From Memory-bound:    0 cycles (0.0%)
 
 [2/9] Model: gpt2-xl
-  Total Cycle:        9,158,144
+  Total Cycle:        173,202,944
   PE Array Area:      0.110592 mm²
   Weight Buffer:      0.459849 mm²
   Input Buffer:       0.485785 mm²
   Total Area:         1.056226 mm²
-  DRAM Energy:        869.60 uJ
-  On-chip Energy:     1227.08 uJ
-  Total Energy:       2096.68 uJ
-  Total Ops:          18.05 GOPS
-  Total Power:        228.94 mW
-  Total GOps per Power: 78.83 GOPS/W
-  Energy Delay Product: 19201727558.53
+  DRAM Energy:        16087.70 uJ
+  On-chip Energy:     23269.94 uJ
+  Total Energy:       39357.64 uJ
+  Total Ops:          17.98 GOPS
+  Total Power:        227.23 mW
+  Total GOps per Power: 79.13 GOPS/W
+  Energy Delay Product: 6816858890634.02
   Bottleneck Analysis:
-    Total Layers:         97
-    Memory-bound Layers:  48 (49.5%)
-    Compute-bound Layers: 49 (50.5%)
+    Total Layers:         289
+    Memory-bound Layers:  48 (16.6%)
+    Compute-bound Layers: 241 (83.4%)
   Latency Contribution:
-    Total Latency:        9,158,144 cycles
-    From Compute-bound:   8,972,864 cycles (98.0%)
-    From Memory-bound:    185,280 cycles (2.0%)
+    Total Latency:        173,202,944 cycles
+    From Compute-bound:   173,017,664 cycles (99.9%)
+    From Memory-bound:    185,280 cycles (0.1%)
 
 [3/9] Model: microsoft/phi-2
   Total Cycle:        294,853,568
@@ -206,5 +206,5 @@ pe_area: 768.0
 
 
 Summary:
-Latency (cycles): [7268608, 9158144, 294853568, 294589888, 735598912, 786429952, 791068672, 722573228, 1555550208]
-Energy [On-chip, Total] (uJ): [[977, 1661], [1227, 2097], [39608, 66999], [39573, 66939], [98818, 167243], [105672, 178820], [106294, 179821], [97070, 164287], [209025, 353737]]
+Latency (cycles): [86111488, 173202944, 294853568, 294589888, 735598912, 786429952, 791068672, 722573228, 1555550208]
+Energy [On-chip, Total] (uJ): [[11570, 19532], [23270, 39358], [39608, 66999], [39573, 66939], [98818, 167243], [105672, 178820], [106294, 179821], [97070, 164287], [209025, 353737]]

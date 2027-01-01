@@ -54,8 +54,8 @@ if __name__ == "__main__":
     print()
 
     total_ops_list = {
-        'gpt2-large': 65434880*2,
-        'gpt2-xl': 82638400*2,
+        'gpt2-large': 773223680*2,
+        'gpt2-xl': 1557198400*2,
         'microsoft/phi-2': 2650537984*2,
         'facebook/opt-2.7b': 2648162304*2,
         'meta-llama/Llama-2-7b-hf': 6611533824*2,
